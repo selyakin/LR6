@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sql/queries.sql</file>
+        <file alias="monochrome.qss">style.qss</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,74 @@
+QWidget {
+    color: #141414;
+    font-size: 13px;
+}
+QMainWindow, QDialog, QMessageBox { background: white; }
+QLabel#title { font-size: 20px; font-weight: bold; color: black; }
+QLabel#note { color: #555555; }
+QLabel#connection {
+    background: #f3f3f3;
+    color: #262626;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    padding: 4px 12px;
+}
+QTabWidget::pane { border: 0; border-top: 1px solid #d5d5d5; }
+QTabBar::tab {
+    background: transparent;
+    color: #484848;
+    padding: 10px 12px;
+    border-bottom: 3px solid transparent;
+}
+QTabBar::tab:selected { color: black; border-bottom-color: black; font-weight: bold; }
+QTabBar::tab:hover:!selected { background: #f3f3f3; }
+QLineEdit, QComboBox, QSpinBox, QPlainTextEdit, QTableView, QComboBox QAbstractItemView {
+    border: 1px solid #c8c8c8;
+    border-radius: 5px;
+    background: white;
+    selection-background-color: #191919;
+    selection-color: white;
+}
+QLineEdit, QComboBox, QSpinBox { min-height: 23px; padding: 4px 8px; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus { border-color: black; }
+QSpinBox QLineEdit { padding: 0; min-height: 0; border: 0; }
+QPushButton {
+    min-height: 23px;
+    padding: 4px 12px;
+    border: 1px solid #bdbdbd;
+    background: white;
+    border-radius: 5px;
+    font-weight: 500;
+}
+QPushButton:focus { border-color: black; }
+QPushButton:hover { background: #efefef; border-color: #777777; }
+QPushButton:pressed { background: #dddddd; }
+QPushButton#primary { color: white; border-color: black; background: black; }
+QPushButton#primary:hover { background: #333333; }
+QPushButton#primary:pressed { background: #494949; }
+QPushButton:disabled, QPushButton#primary:disabled {
+    color: #797979;
+    border-color: #dedede;
+    background: #f4f4f4;
+}
+QTableView { alternate-background-color: #f7f7f7; }
+QTableView::item { padding: 2px 6px; border-bottom: 1px solid #e8e8e8; }
+QTableView::item:selected, QComboBox QAbstractItemView::item:selected {
+    background: #191919;
+    color: white;
+}
+QHeaderView::section {
+    background: #eaeaea;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 8px;
+}
+QPlainTextEdit {
+    padding: 8px;
+    background: #161616;
+    color: white;
+    selection-background-color: white;
+    selection-color: black;
+}
+QSplitter::handle { background: #cccccc; height: 5px; }
+QToolTip { color: black; background: white; border: 1px solid #999999; }
